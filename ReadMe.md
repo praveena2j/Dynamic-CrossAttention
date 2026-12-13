@@ -1,6 +1,9 @@
 # Audio–Visual Fusion for Emotion Recognition in the Valence–Arousal Space Using Joint Cross-Attention
 Code for our paper "Cross-Attention is not always needed: Dynamic Cross-Attention for Audio-Visual Dimensional Emotion Recognition" accepted to IEEE ICME 2024. Our paper can be found [here](https://ieeexplore.ieee.org/document/10687371).
 
+> **Related work · CVPR Workshops 2025**
+> [GRJCA and HGRJCA](https://praveena2j.github.io/grjca/) extend the gating idea to multiple rounds of joint cross-attention, including a hierarchical model that combines stage outputs. [Try both PyTorch blocks on CPU](https://github.com/praveena2j/ABAW8#try-both-blocks-on-cpu).
+
 ## Citation
 
 If you find this code useful for your research, please cite our paper.
