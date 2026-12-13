@@ -4,6 +4,8 @@ Code for our paper "Cross-Attention is not always needed: Dynamic Cross-Attentio
 > **Related work · CVPR Workshops 2025**
 > [GRJCA and HGRJCA](https://praveena2j.github.io/grjca/) extend the gating idea to multiple rounds of joint cross-attention, including a hierarchical model that combines stage outputs. [Try both PyTorch blocks on CPU](https://github.com/praveena2j/ABAW8#try-both-blocks-on-cpu).
 
+When the expression labels themselves are uncertain, the [IEEE TAFFC survey guide](https://github.com/praveena2j/awesome-Weakly-Supervised-Facial-Behavior-Analysis#classification-inaccurate) compares approaches to noisy facial annotations.
+
 ## Citation
 
 If you find this code useful for your research, please cite our paper.
